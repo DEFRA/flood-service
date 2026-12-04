@@ -6,8 +6,7 @@
 
 ## Tickets
 
-  - FSR-1750 | Update webchat to call SDK.authorize
-
+  - FSR-1678 | Webchat message sanitisation
 
 ## Instructions
 
