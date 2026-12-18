@@ -38,7 +38,7 @@
     "eslint": "10.14.0",
     "jest": "30.5.2",
     "jest-extended": "7.0.0",
-    "neostandard": "0.14.1",
+    "neostandard": "0.14.2",
     "nodemon": "3.1.14"
   },
   "overrides": {
